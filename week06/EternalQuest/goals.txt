@@ -1,0 +1,2 @@
+0
+SimpleGoal:stealth|stealth|100|False
